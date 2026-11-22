@@ -78,3 +78,4 @@ class MobilMember extends Mobil with Berlangganan {
     return diskon(super.biaya(keluar));
   }
 }
+hagad
